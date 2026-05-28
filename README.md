@@ -1,5 +1,11 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Product pages
+
+- `/products` shows the product grid.
+- Clicking a product opens `/products/[slug]` (example: `/products/classic-white-tee`).
+- The detail page matches the screenshot-style layout with image gallery, size selector, pricing, and tabs.
+
 ## Getting Started
 
 First, run the development server:
